@@ -38,3 +38,35 @@ body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opac
 @media(hover:hover) and (pointer:fine){body:hover .cursor-glow{opacity:1}}
 @media(max-width:760px){.photo{transform:rotateZ(1deg)}.reveal{transform:translateY(18px)}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+
+
+/* ===== RESPONSIVE HERO / PHOTO POSITION FIX ===== */
+html,body{width:100%;max-width:100%;overflow-x:clip}
+.hero{width:min(1100px,calc(100% - 48px));grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);column-gap:clamp(18px,3vw,48px)}
+.heroText,.portrait{min-width:0}
+.portrait{width:100%;max-width:100%;overflow:visible}
+.photo{width:min(290px,78%);max-width:100%;height:360px}
+.top{right:0}
+.bottom{left:0}
+@media(max-width:1050px){
+  .nav{width:calc(100% - 40px)}
+  .nav nav{gap:18px}
+  .hero{grid-template-columns:minmax(0,1fr) minmax(280px,.82fr);column-gap:18px}
+  .hero h1{font-size:clamp(48px,7vw,76px);letter-spacing:-3.5px}
+  .portrait{height:390px}
+  .photo{width:min(260px,78%);height:330px}
+  .float{font-size:8px;padding:9px 10px}
+}
+@media(max-width:760px){
+  .hero{width:calc(100% - 32px);grid-template-columns:minmax(0,1fr);row-gap:12px}
+  .heroText{width:100%}
+  .portrait{width:100%;max-width:440px;margin:12px auto 0;height:360px;grid-row:auto}
+  .photo{width:min(255px,72vw);height:320px}
+  .top{right:2%}
+  .bottom{left:2%}
+}
+@media(max-width:420px){
+  .hero h1{font-size:clamp(43px,13vw,58px);letter-spacing:-2.5px}
+  .portrait{height:335px}
+  .photo{height:295px}
+}
