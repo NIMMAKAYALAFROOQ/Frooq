@@ -85,3 +85,5 @@ html,body{width:100%;max-width:100%;overflow-x:clip}
 .code-playground iframe{display:block;width:100%;height:540px;border:0;background:#fff}
 @media(max-width:760px){.code-playground{grid-column:2}.code-playground iframe{height:460px}}
 @media(max-width:520px){.project-actions{gap:12px}.code-playground{grid-column:1/-1}.code-playground iframe{height:420px}}
+
+.project-note{margin-top:12px;color:#87958b;font-size:10px;line-height:1.5}
